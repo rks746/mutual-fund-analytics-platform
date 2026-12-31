@@ -1,0 +1,670 @@
+{
+  "latest_aum_date": "2025-12-31",
+  "industry_aum_lakh_crore": 62.74,
+  "sbi_aum_lakh_crore": 12.5,
+  "scheme_count_in_aum_snapshot": 1522,
+  "sample_schemes": 40,
+  "sip_peak_crore": 31002.0,
+  "sip_peak_month": "2025-12",
+  "sip_start_crore": 11517.0,
+  "folios_start": 13.26,
+  "folios_end": 26.12,
+  "t30_sip_share_pct": 66.7,
+  "top_category": "Liquid",
+  "top_category_inflow_crore": 451275.0,
+  "nifty_2023_pct": 16.1,
+  "nifty_2024_pct": -15.5,
+  "nifty_2024_drawdown_pct": -24.5,
+  "top_equity_scheme": "Mirae Asset Large Cap Fund - Regular - Growth",
+  "top_equity_score": 84.8,
+  "top_equity_cagr_3yr": 31.5,
+  "top_equity_sharpe": 1.45,
+  "worst_drawdown_scheme": "SBI Small Cap Fund - Direct Plan - Growth",
+  "worst_drawdown_pct": -52.57,
+  "worst_drawdown_window": "2023-01-17 to 2025-10-28",
+  "best_sharpe_scheme": "Mirae Asset Large Cap Fund - Regular - Growth",
+  "best_sharpe": 1.45,
+  "worst_var_scheme": "SBI Small Cap Fund - Direct Plan - Growth",
+  "worst_var_pct": -2.69,
+  "at_risk_sip_pct": 97.8,
+  "continuity_investors": 1362,
+  "richest_cohort_year": 2024,
+  "richest_cohort_crore": 225.81,
+  "top_sector": "Banking",
+  "top_sector_share_pct": 19.3,
+  "expense_below_1pct": 14,
+  "direct_expense_pct": 0.78,
+  "regular_expense_pct": 1.35,
+  "five_year_cagr_missing": 40,
+  "full_period_years": 4.56,
+  "returns_within_5pct": 100.0,
+  "eda_findings": [
+    "SIP inflows in this file rise from 11,517 crore in Jan 2022 to a peak of 31,002 crore in Dec 2025.",
+    "On 31 Dec 2025, SBI is the largest of the ten fund houses at 12.50 lakh crore; the ten houses together hold 62.74 lakh crore across 1,522 schemes.",
+    "Folio count grows from 13.26 crore in 2022-01-01 to 26.12 crore in 2025-12-01.",
+    "T30 cities account for 66.7% of SIP rupees in the investor file, with B30 making up the rest.",
+    "The 26-35 age band is 41.1% of transactions, and 66.5% of transactions are tagged Male.",
+    "Across Apr 2024-Mar 2025, Liquid has the largest net inflow at 451,275 crore.",
+    "Nifty 50 gains 16.1% in calendar 2023 and -15.5% in calendar 2024, with a -24.5% peak-to-trough decline inside 2024.",
+    "SBI Bluechip Regular and HDFC Top 100 Direct have a daily-return correlation of 0.02, while SBI Bluechip Regular versus SBI Gilt is 0.02.",
+    "Banking is the largest equity-holding sector by market value, at 19.3% of equity portfolio value in the holdings file.",
+    "100.0% of scheme daily returns sit between -5% and +5%, so the return distribution is usable for VaR and Sharpe; 0 observations exceed 8% in a day."
+  ],
+  "advanced_findings": [
+    "The most negative 95% daily VaR is SBI Small Cap Fund - Direct Plan - Growth at -2.69% (CVaR -3.24%).",
+    "The highest Sharpe ratio in the 40-scheme set is Mirae Asset Large Cap Fund - Regular - Growth at 1.45, which is why low-volatility debt can outrank equity on a raw Sharpe sort.",
+    "The 2024 first-transaction cohort has invested the most, 225.8 crore of SIP plus lumpsum, and its largest SIP destination is HDFC Mid-Cap Opportunities Fund - Direct - Growth.",
+    "Among investors with at least six SIP transactions, 97.8% have an average gap above 35 days and are flagged at-risk.",
+    "The most concentrated equity book is Axis Bluechip Fund - Regular - Growth with an HHI of 0.206. Direct plans average a 0.78% expense ratio versus 1.35% for Regular plans."
+  ],
+  "top_equity": [
+    {
+      "scheme_name": "Mirae Asset Large Cap Fund - Regular - Growth",
+      "fund_house": "Mirae Asset MF",
+      "cagr_3yr_pct": 31.5,
+      "sharpe_ratio": 1.45,
+      "alpha_annual_pct": 26.98,
+      "max_drawdown_pct": -11.27,
+      "fund_score": 84.75,
+      "te_nifty100_pct": 18.97
+    },
+    {
+      "scheme_name": "HDFC Mid-Cap Opportunities Fund - Regular - Growth",
+      "fund_house": "HDFC Mutual Fund",
+      "cagr_3yr_pct": 33.76,
+      "sharpe_ratio": 1.09,
+      "alpha_annual_pct": 27.2,
+      "max_drawdown_pct": -16.22,
+      "fund_score": 82.25,
+      "te_nifty100_pct": 22.87
+    },
+    {
+      "scheme_name": "ICICI Pru Midcap Fund - Regular - Growth",
+      "fund_house": "ICICI Prudential MF",
+      "cagr_3yr_pct": 29.65,
+      "sharpe_ratio": 1.18,
+      "alpha_annual_pct": 29.26,
+      "max_drawdown_pct": -18.19,
+      "fund_score": 82.25,
+      "te_nifty100_pct": 23.2
+    },
+    {
+      "scheme_name": "Kotak Flexicap Fund - Regular - Growth",
+      "fund_house": "Kotak Mahindra MF",
+      "cagr_3yr_pct": 25.41,
+      "sharpe_ratio": 1.31,
+      "alpha_annual_pct": 27.33,
+      "max_drawdown_pct": -12.97,
+      "fund_score": 79.75,
+      "te_nifty100_pct": 20.64
+    },
+    {
+      "scheme_name": "Axis Midcap Fund - Regular - Growth",
+      "fund_house": "Axis Mutual Fund",
+      "cagr_3yr_pct": 36.24,
+      "sharpe_ratio": 1.0,
+      "alpha_annual_pct": 26.08,
+      "max_drawdown_pct": -20.96,
+      "fund_score": 77.0,
+      "te_nifty100_pct": 23.77
+    }
+  ],
+  "aum_latest": [
+    {
+      "fund_house": "SBI Mutual Fund",
+      "aum_lakh_crore": 12.5,
+      "num_schemes": 186
+    },
+    {
+      "fund_house": "ICICI Prudential MF",
+      "aum_lakh_crore": 10.74,
+      "num_schemes": 216
+    },
+    {
+      "fund_house": "HDFC Mutual Fund",
+      "aum_lakh_crore": 9.3,
+      "num_schemes": 195
+    },
+    {
+      "fund_house": "Nippon India MF",
+      "aum_lakh_crore": 7.0,
+      "num_schemes": 177
+    },
+    {
+      "fund_house": "Kotak Mahindra MF",
+      "aum_lakh_crore": 5.8,
+      "num_schemes": 168
+    },
+    {
+      "fund_house": "Aditya Birla Sun Life MF",
+      "aum_lakh_crore": 4.6,
+      "num_schemes": 199
+    },
+    {
+      "fund_house": "UTI Mutual Fund",
+      "aum_lakh_crore": 4.1,
+      "num_schemes": 142
+    },
+    {
+      "fund_house": "Axis Mutual Fund",
+      "aum_lakh_crore": 3.5,
+      "num_schemes": 95
+    },
+    {
+      "fund_house": "Mirae Asset MF",
+      "aum_lakh_crore": 2.9,
+      "num_schemes": 56
+    },
+    {
+      "fund_house": "DSP Mutual Fund",
+      "aum_lakh_crore": 2.3,
+      "num_schemes": 88
+    }
+  ],
+  "queries": [
+    {
+      "query": 1,
+      "rows": 5,
+      "columns": [
+        "scheme_name",
+        "fund_house",
+        "plan",
+        "aum_crore"
+      ],
+      "preview": [
+        {
+          "scheme_name": "Mirae Asset Emerging Bluechip Fund - Regular - Growth",
+          "fund_house": "Mirae Asset MF",
+          "plan": "Regular",
+          "aum_crore": 49046.0
+        },
+        {
+          "scheme_name": "Kotak Emerging Equity Fund - Regular - Growth",
+          "fund_house": "Kotak Mahindra MF",
+          "plan": "Regular",
+          "aum_crore": 47469.0
+        },
+        {
+          "scheme_name": "Nippon India Small Cap Fund - Regular - Growth",
+          "fund_house": "Nippon India MF",
+          "plan": "Regular",
+          "aum_crore": 43630.0
+        },
+        {
+          "scheme_name": "DSP Top 100 Equity Fund - Regular - Growth",
+          "fund_house": "DSP Mutual Fund",
+          "plan": "Regular",
+          "aum_crore": 41828.0
+        },
+        {
+          "scheme_name": "UTI Mid Cap Fund - Regular - Growth",
+          "fund_house": "UTI Mutual Fund",
+          "plan": "Regular",
+          "aum_crore": 41728.0
+        }
+      ]
+    },
+    {
+      "query": 2,
+      "rows": 2120,
+      "columns": [
+        "year",
+        "month",
+        "scheme_name",
+        "avg_nav"
+      ],
+      "preview": [
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "ABSL Frontline Equity Fund - Regular - Growth",
+          "avg_nav": 310.2722
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "ABSL Liquid Fund - Regular - Growth",
+          "avg_nav": 311.6351
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "ABSL Small Cap Fund - Regular - Growth",
+          "avg_nav": 38.7061
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "Axis Bluechip Fund - Direct - Growth",
+          "avg_nav": 40.5503
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "Axis Bluechip Fund - Regular - Growth",
+          "avg_nav": 38.8517
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "Axis Midcap Fund - Regular - Growth",
+          "avg_nav": 67.5362
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "Axis Small Cap Fund - Regular - Growth",
+          "avg_nav": 52.8123
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "scheme_name": "DSP Midcap Fund - Regular - Growth",
+          "avg_nav": 79.327
+        }
+      ]
+    },
+    {
+      "query": 3,
+      "rows": 48,
+      "columns": [
+        "month_start",
+        "sip_inflow_crore",
+        "yoy_growth_pct",
+        "sip_aum_lakh_crore"
+      ],
+      "preview": [
+        {
+          "month_start": "2022-01-01",
+          "sip_inflow_crore": 11517.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 4.8
+        },
+        {
+          "month_start": "2022-02-01",
+          "sip_inflow_crore": 11438.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 4.85
+        },
+        {
+          "month_start": "2022-03-01",
+          "sip_inflow_crore": 12328.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.01
+        },
+        {
+          "month_start": "2022-04-01",
+          "sip_inflow_crore": 11863.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.12
+        },
+        {
+          "month_start": "2022-05-01",
+          "sip_inflow_crore": 12286.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.15
+        },
+        {
+          "month_start": "2022-06-01",
+          "sip_inflow_crore": 12276.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.18
+        },
+        {
+          "month_start": "2022-07-01",
+          "sip_inflow_crore": 12140.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.25
+        },
+        {
+          "month_start": "2022-08-01",
+          "sip_inflow_crore": 12694.0,
+          "yoy_growth_pct": NaN,
+          "sip_aum_lakh_crore": 5.31
+        }
+      ]
+    },
+    {
+      "query": 4,
+      "rows": 12,
+      "columns": [
+        "state",
+        "sip_crore",
+        "lumpsum_crore",
+        "redemption_crore",
+        "txn_count"
+      ],
+      "preview": [
+        {
+          "state": "Madhya Pradesh",
+          "sip_crore": 2.07,
+          "lumpsum_crore": 18.38,
+          "redemption_crore": 10.38,
+          "txn_count": 2931
+        },
+        {
+          "state": "Punjab",
+          "sip_crore": 2.01,
+          "lumpsum_crore": 18.41,
+          "redemption_crore": 11.15,
+          "txn_count": 2965
+        },
+        {
+          "state": "Telangana",
+          "sip_crore": 1.86,
+          "lumpsum_crore": 17.43,
+          "redemption_crore": 9.73,
+          "txn_count": 2718
+        },
+        {
+          "state": "Gujarat",
+          "sip_crore": 1.84,
+          "lumpsum_crore": 18.09,
+          "redemption_crore": 9.9,
+          "txn_count": 2780
+        },
+        {
+          "state": "Tamil Nadu",
+          "sip_crore": 1.84,
+          "lumpsum_crore": 17.77,
+          "redemption_crore": 11.91,
+          "txn_count": 2806
+        },
+        {
+          "state": "Haryana",
+          "sip_crore": 1.82,
+          "lumpsum_crore": 16.33,
+          "redemption_crore": 9.81,
+          "txn_count": 2736
+        },
+        {
+          "state": "Karnataka",
+          "sip_crore": 1.77,
+          "lumpsum_crore": 15.44,
+          "redemption_crore": 10.16,
+          "txn_count": 2621
+        },
+        {
+          "state": "Uttar Pradesh",
+          "sip_crore": 1.75,
+          "lumpsum_crore": 16.56,
+          "redemption_crore": 10.22,
+          "txn_count": 2695
+        }
+      ]
+    },
+    {
+      "query": 5,
+      "rows": 14,
+      "columns": [
+        "amfi_code",
+        "scheme_name",
+        "fund_house",
+        "plan",
+        "category",
+        "expense_ratio_pct"
+      ],
+      "preview": [
+        {
+          "amfi_code": 118636,
+          "scheme_name": "Nippon India Gilt Securities Fund - Regular - Growth",
+          "fund_house": "Nippon India MF",
+          "plan": "Regular",
+          "category": "Debt",
+          "expense_ratio_pct": 0.55
+        },
+        {
+          "amfi_code": 100025,
+          "scheme_name": "HDFC Short Term Debt Fund - Regular - Growth",
+          "fund_house": "HDFC Mutual Fund",
+          "plan": "Regular",
+          "category": "Debt",
+          "expense_ratio_pct": 0.56
+        },
+        {
+          "amfi_code": 120844,
+          "scheme_name": "Kotak Liquid Fund - Regular - Growth",
+          "fund_house": "Kotak Mahindra MF",
+          "plan": "Regular",
+          "category": "Debt",
+          "expense_ratio_pct": 0.6
+        },
+        {
+          "amfi_code": 119552,
+          "scheme_name": "SBI Bluechip Fund - Direct Plan - Growth",
+          "fund_house": "SBI Mutual Fund",
+          "plan": "Direct",
+          "category": "Equity",
+          "expense_ratio_pct": 0.66
+        },
+        {
+          "amfi_code": 118633,
+          "scheme_name": "Nippon India Large Cap Fund - Direct - Growth",
+          "fund_house": "Nippon India MF",
+          "plan": "Direct",
+          "category": "Equity",
+          "expense_ratio_pct": 0.72
+        },
+        {
+          "amfi_code": 119599,
+          "scheme_name": "SBI Small Cap Fund - Direct Plan - Growth",
+          "fund_house": "SBI Mutual Fund",
+          "plan": "Direct",
+          "category": "Equity",
+          "expense_ratio_pct": 0.72
+        },
+        {
+          "amfi_code": 120507,
+          "scheme_name": "ICICI Pru Liquid Fund - Regular - Growth",
+          "fund_house": "ICICI Prudential MF",
+          "plan": "Regular",
+          "category": "Debt",
+          "expense_ratio_pct": 0.74
+        },
+        {
+          "amfi_code": 119093,
+          "scheme_name": "Axis Bluechip Fund - Direct - Growth",
+          "fund_house": "Axis Mutual Fund",
+          "plan": "Direct",
+          "category": "Equity",
+          "expense_ratio_pct": 0.75
+        }
+      ]
+    },
+    {
+      "query": 6,
+      "rows": 10,
+      "columns": [
+        "fund_house",
+        "aum_lakh_crore",
+        "aum_crore",
+        "num_schemes"
+      ],
+      "preview": [
+        {
+          "fund_house": "SBI Mutual Fund",
+          "aum_lakh_crore": 12.5,
+          "aum_crore": 1250000.0,
+          "num_schemes": 186
+        },
+        {
+          "fund_house": "ICICI Prudential MF",
+          "aum_lakh_crore": 10.74,
+          "aum_crore": 1074000.0,
+          "num_schemes": 216
+        },
+        {
+          "fund_house": "HDFC Mutual Fund",
+          "aum_lakh_crore": 9.3,
+          "aum_crore": 930000.0,
+          "num_schemes": 195
+        },
+        {
+          "fund_house": "Nippon India MF",
+          "aum_lakh_crore": 7.0,
+          "aum_crore": 700000.0,
+          "num_schemes": 177
+        },
+        {
+          "fund_house": "Kotak Mahindra MF",
+          "aum_lakh_crore": 5.8,
+          "aum_crore": 580000.0,
+          "num_schemes": 168
+        },
+        {
+          "fund_house": "Aditya Birla Sun Life MF",
+          "aum_lakh_crore": 4.6,
+          "aum_crore": 460000.0,
+          "num_schemes": 199
+        },
+        {
+          "fund_house": "UTI Mutual Fund",
+          "aum_lakh_crore": 4.1,
+          "aum_crore": 410000.0,
+          "num_schemes": 142
+        },
+        {
+          "fund_house": "Axis Mutual Fund",
+          "aum_lakh_crore": 3.5,
+          "aum_crore": 350000.0,
+          "num_schemes": 95
+        }
+      ]
+    },
+    {
+      "query": 7,
+      "rows": 2,
+      "columns": [
+        "plan",
+        "schemes",
+        "avg_expense_ratio_pct",
+        "min_expense_ratio_pct",
+        "max_expense_ratio_pct"
+      ],
+      "preview": [
+        {
+          "plan": "Direct",
+          "schemes": 8,
+          "avg_expense_ratio_pct": 0.78,
+          "min_expense_ratio_pct": 0.66,
+          "max_expense_ratio_pct": 0.92
+        },
+        {
+          "plan": "Regular",
+          "schemes": 32,
+          "avg_expense_ratio_pct": 1.351,
+          "min_expense_ratio_pct": 0.55,
+          "max_expense_ratio_pct": 1.64
+        }
+      ]
+    },
+    {
+      "query": 8,
+      "rows": 2,
+      "columns": [
+        "year",
+        "purchase_crore",
+        "redemption_crore",
+        "net_flow_crore"
+      ],
+      "preview": [
+        {
+          "year": 2024,
+          "purchase_crore": 162.03,
+          "redemption_crore": 88.03,
+          "net_flow_crore": 74.01
+        },
+        {
+          "year": 2025,
+          "purchase_crore": 65.67,
+          "redemption_crore": 36.42,
+          "net_flow_crore": 29.25
+        }
+      ]
+    },
+    {
+      "query": 9,
+      "rows": 5,
+      "columns": [
+        "age_group",
+        "sip_txns",
+        "avg_sip_inr",
+        "total_sip_crore"
+      ],
+      "preview": [
+        {
+          "age_group": "56+",
+          "sip_txns": 1478,
+          "avg_sip_inr": 11575.0,
+          "total_sip_crore": 1.71
+        },
+        {
+          "age_group": "46-55",
+          "sip_txns": 2300,
+          "avg_sip_inr": 11137.0,
+          "total_sip_crore": 2.56
+        },
+        {
+          "age_group": "26-35",
+          "sip_txns": 8063,
+          "avg_sip_inr": 10987.0,
+          "total_sip_crore": 8.86
+        },
+        {
+          "age_group": "18-25",
+          "sip_txns": 2949,
+          "avg_sip_inr": 10953.0,
+          "total_sip_crore": 3.23
+        },
+        {
+          "age_group": "36-45",
+          "sip_txns": 4926,
+          "avg_sip_inr": 10886.0,
+          "total_sip_crore": 5.36
+        }
+      ]
+    },
+    {
+      "query": 10,
+      "rows": 12,
+      "columns": [
+        "category",
+        "net_inflow_crore"
+      ],
+      "preview": [
+        {
+          "category": "Liquid",
+          "net_inflow_crore": 451275.0
+        },
+        {
+          "category": "Sectoral/Thematic",
+          "net_inflow_crore": 103829.0
+        },
+        {
+          "category": "Flexi Cap",
+          "net_inflow_crore": 63989.0
+        },
+        {
+          "category": "Large & Mid Cap",
+          "net_inflow_crore": 57752.0
+        },
+        {
+          "category": "Short Duration",
+          "net_inflow_crore": 55530.0
+        },
+        {
+          "category": "Mid Cap",
+          "net_inflow_crore": 55312.0
+        },
+        {
+          "category": "Small Cap",
+          "net_inflow_crore": 46596.0
+        },
+        {
+          "category": "Hybrid",
+          "net_inflow_crore": 38868.0
+        }
+      ]
+    }
+  ]
+}

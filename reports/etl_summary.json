@@ -1,0 +1,832 @@
+{
+  "quality": {
+    "profiles": [
+      {
+        "dataset": "fund_master",
+        "file": "01_fund_master.csv",
+        "rows": 40,
+        "columns": 15,
+        "dtypes": {
+          "amfi_code": "int64",
+          "fund_house": "str",
+          "scheme_name": "str",
+          "category": "str",
+          "sub_category": "str",
+          "plan": "str",
+          "launch_date": "str",
+          "benchmark": "str",
+          "expense_ratio_pct": "float64",
+          "exit_load_pct": "float64",
+          "min_sip_amount": "int64",
+          "min_lumpsum_amount": "int64",
+          "fund_manager": "str",
+          "risk_category": "str",
+          "sebi_category_code": "str"
+        },
+        "head": [
+          {
+            "amfi_code": 119551,
+            "fund_house": "SBI Mutual Fund",
+            "scheme_name": "SBI Bluechip Fund - Regular Plan - Growth",
+            "category": "Equity",
+            "sub_category": "Large Cap",
+            "plan": "Regular",
+            "launch_date": "2006-02-14",
+            "benchmark": "NIFTY 100 TRI",
+            "expense_ratio_pct": 1.54,
+            "exit_load_pct": 1.0,
+            "min_sip_amount": 500,
+            "min_lumpsum_amount": 1000,
+            "fund_manager": "Sohini Andani",
+            "risk_category": "Moderate",
+            "sebi_category_code": "EC01"
+          },
+          {
+            "amfi_code": 119552,
+            "fund_house": "SBI Mutual Fund",
+            "scheme_name": "SBI Bluechip Fund - Direct Plan - Growth",
+            "category": "Equity",
+            "sub_category": "Large Cap",
+            "plan": "Direct",
+            "launch_date": "2013-01-01",
+            "benchmark": "NIFTY 100 TRI",
+            "expense_ratio_pct": 0.66,
+            "exit_load_pct": 1.0,
+            "min_sip_amount": 500,
+            "min_lumpsum_amount": 1000,
+            "fund_manager": "Sohini Andani",
+            "risk_category": "Moderate",
+            "sebi_category_code": "EC01"
+          },
+          {
+            "amfi_code": 119598,
+            "fund_house": "SBI Mutual Fund",
+            "scheme_name": "SBI Small Cap Fund - Regular Plan - Growth",
+            "category": "Equity",
+            "sub_category": "Small Cap",
+            "plan": "Regular",
+            "launch_date": "2009-09-09",
+            "benchmark": "BSE 250 SmallCap TRI",
+            "expense_ratio_pct": 1.43,
+            "exit_load_pct": 1.0,
+            "min_sip_amount": 500,
+            "min_lumpsum_amount": 1000,
+            "fund_manager": "R. Srinivasan",
+            "risk_category": "Very High",
+            "sebi_category_code": "EC03"
+          },
+          {
+            "amfi_code": 119599,
+            "fund_house": "SBI Mutual Fund",
+            "scheme_name": "SBI Small Cap Fund - Direct Plan - Growth",
+            "category": "Equity",
+            "sub_category": "Small Cap",
+            "plan": "Direct",
+            "launch_date": "2013-01-01",
+            "benchmark": "BSE 250 SmallCap TRI",
+            "expense_ratio_pct": 0.72,
+            "exit_load_pct": 1.0,
+            "min_sip_amount": 500,
+            "min_lumpsum_amount": 1000,
+            "fund_manager": "R. Srinivasan",
+            "risk_category": "Very High",
+            "sebi_category_code": "EC03"
+          },
+          {
+            "amfi_code": 119120,
+            "fund_house": "SBI Mutual Fund",
+            "scheme_name": "SBI Magnum Gilt Fund - Regular Plan - Growth",
+            "category": "Debt",
+            "sub_category": "Gilt",
+            "plan": "Regular",
+            "launch_date": "2000-12-30",
+            "benchmark": "CRISIL Dynamic Gilt Index",
+            "expense_ratio_pct": 0.77,
+            "exit_load_pct": 0.0,
+            "min_sip_amount": 500,
+            "min_lumpsum_amount": 1000,
+            "fund_manager": "Dinesh Ahuja",
+            "risk_category": "Low",
+            "sebi_category_code": "DC02"
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "nav_history",
+        "file": "02_nav_history.csv",
+        "rows": 46000,
+        "columns": 3,
+        "dtypes": {
+          "amfi_code": "int64",
+          "date": "str",
+          "nav": "float64"
+        },
+        "head": [
+          {
+            "amfi_code": 119551,
+            "date": "2022-01-03",
+            "nav": 54.3856
+          },
+          {
+            "amfi_code": 119551,
+            "date": "2022-01-04",
+            "nav": 54.3474
+          },
+          {
+            "amfi_code": 119551,
+            "date": "2022-01-05",
+            "nav": 54.6869
+          },
+          {
+            "amfi_code": 119551,
+            "date": "2022-01-06",
+            "nav": 55.455
+          },
+          {
+            "amfi_code": 119551,
+            "date": "2022-01-07",
+            "nav": 55.3692
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "aum_by_fund_house",
+        "file": "03_aum_by_fund_house.csv",
+        "rows": 90,
+        "columns": 5,
+        "dtypes": {
+          "date": "str",
+          "fund_house": "str",
+          "aum_lakh_crore": "float64",
+          "aum_crore": "int64",
+          "num_schemes": "int64"
+        },
+        "head": [
+          {
+            "date": "2022-03-31",
+            "fund_house": "SBI Mutual Fund",
+            "aum_lakh_crore": 6.05,
+            "aum_crore": 605000,
+            "num_schemes": 186
+          },
+          {
+            "date": "2022-03-31",
+            "fund_house": "ICICI Prudential MF",
+            "aum_lakh_crore": 4.65,
+            "aum_crore": 465000,
+            "num_schemes": 216
+          },
+          {
+            "date": "2022-03-31",
+            "fund_house": "HDFC Mutual Fund",
+            "aum_lakh_crore": 4.35,
+            "aum_crore": 435000,
+            "num_schemes": 195
+          },
+          {
+            "date": "2022-03-31",
+            "fund_house": "Nippon India MF",
+            "aum_lakh_crore": 2.7,
+            "aum_crore": 270000,
+            "num_schemes": 177
+          },
+          {
+            "date": "2022-03-31",
+            "fund_house": "Kotak Mahindra MF",
+            "aum_lakh_crore": 2.7,
+            "aum_crore": 270000,
+            "num_schemes": 168
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "monthly_sip_inflows",
+        "file": "04_monthly_sip_inflows.csv",
+        "rows": 48,
+        "columns": 6,
+        "dtypes": {
+          "month": "str",
+          "sip_inflow_crore": "int64",
+          "active_sip_accounts_crore": "float64",
+          "new_sip_accounts_lakh": "float64",
+          "sip_aum_lakh_crore": "float64",
+          "yoy_growth_pct": "float64"
+        },
+        "head": [
+          {
+            "month": "2022-01",
+            "sip_inflow_crore": 11517,
+            "active_sip_accounts_crore": 4.91,
+            "new_sip_accounts_lakh": 9.1,
+            "sip_aum_lakh_crore": 4.8,
+            "yoy_growth_pct": null
+          },
+          {
+            "month": "2022-02",
+            "sip_inflow_crore": 11438,
+            "active_sip_accounts_crore": 4.93,
+            "new_sip_accounts_lakh": 8.2,
+            "sip_aum_lakh_crore": 4.85,
+            "yoy_growth_pct": null
+          },
+          {
+            "month": "2022-03",
+            "sip_inflow_crore": 12328,
+            "active_sip_accounts_crore": 5.09,
+            "new_sip_accounts_lakh": 10.5,
+            "sip_aum_lakh_crore": 5.01,
+            "yoy_growth_pct": null
+          },
+          {
+            "month": "2022-04",
+            "sip_inflow_crore": 11863,
+            "active_sip_accounts_crore": 5.48,
+            "new_sip_accounts_lakh": 9.52,
+            "sip_aum_lakh_crore": 5.12,
+            "yoy_growth_pct": null
+          },
+          {
+            "month": "2022-05",
+            "sip_inflow_crore": 12286,
+            "active_sip_accounts_crore": 5.55,
+            "new_sip_accounts_lakh": 8.1,
+            "sip_aum_lakh_crore": 5.15,
+            "yoy_growth_pct": null
+          }
+        ],
+        "nulls": {
+          "yoy_growth_pct": 12
+        }
+      },
+      {
+        "dataset": "category_inflows",
+        "file": "05_category_inflows.csv",
+        "rows": 144,
+        "columns": 3,
+        "dtypes": {
+          "month": "str",
+          "category": "str",
+          "net_inflow_crore": "float64"
+        },
+        "head": [
+          {
+            "month": "2024-04",
+            "category": "Large Cap",
+            "net_inflow_crore": 2413.0
+          },
+          {
+            "month": "2024-04",
+            "category": "Mid Cap",
+            "net_inflow_crore": 3897.0
+          },
+          {
+            "month": "2024-04",
+            "category": "Small Cap",
+            "net_inflow_crore": 3533.0
+          },
+          {
+            "month": "2024-04",
+            "category": "Flexi Cap",
+            "net_inflow_crore": 4947.0
+          },
+          {
+            "month": "2024-04",
+            "category": "Large & Mid Cap",
+            "net_inflow_crore": 4214.0
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "industry_folio_count",
+        "file": "06_industry_folio_count.csv",
+        "rows": 21,
+        "columns": 6,
+        "dtypes": {
+          "month": "str",
+          "total_folios_crore": "float64",
+          "equity_folios_crore": "float64",
+          "debt_folios_crore": "float64",
+          "hybrid_folios_crore": "float64",
+          "others_folios_crore": "float64"
+        },
+        "head": [
+          {
+            "month": "2022-01",
+            "total_folios_crore": 13.26,
+            "equity_folios_crore": 9.28,
+            "debt_folios_crore": 1.86,
+            "hybrid_folios_crore": 0.8,
+            "others_folios_crore": 1.33
+          },
+          {
+            "month": "2022-04",
+            "total_folios_crore": 13.91,
+            "equity_folios_crore": 9.74,
+            "debt_folios_crore": 1.95,
+            "hybrid_folios_crore": 0.83,
+            "others_folios_crore": 1.39
+          },
+          {
+            "month": "2022-07",
+            "total_folios_crore": 13.85,
+            "equity_folios_crore": 9.69,
+            "debt_folios_crore": 1.94,
+            "hybrid_folios_crore": 0.83,
+            "others_folios_crore": 1.38
+          },
+          {
+            "month": "2022-10",
+            "total_folios_crore": 14.12,
+            "equity_folios_crore": 9.88,
+            "debt_folios_crore": 1.98,
+            "hybrid_folios_crore": 0.85,
+            "others_folios_crore": 1.41
+          },
+          {
+            "month": "2023-01",
+            "total_folios_crore": 14.81,
+            "equity_folios_crore": 10.37,
+            "debt_folios_crore": 2.07,
+            "hybrid_folios_crore": 0.89,
+            "others_folios_crore": 1.48
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "scheme_performance",
+        "file": "07_scheme_performance.csv",
+        "rows": 40,
+        "columns": 19,
+        "dtypes": {
+          "amfi_code": "int64",
+          "scheme_name": "str",
+          "fund_house": "str",
+          "category": "str",
+          "plan": "str",
+          "return_1yr_pct": "float64",
+          "return_3yr_pct": "float64",
+          "return_5yr_pct": "float64",
+          "benchmark_3yr_pct": "float64",
+          "alpha": "float64",
+          "beta": "float64",
+          "sharpe_ratio": "float64",
+          "sortino_ratio": "float64",
+          "std_dev_ann_pct": "float64",
+          "max_drawdown_pct": "float64",
+          "aum_crore": "int64",
+          "expense_ratio_pct": "float64",
+          "morningstar_rating": "int64",
+          "risk_grade": "str"
+        },
+        "head": [
+          {
+            "amfi_code": 119551,
+            "scheme_name": "SBI Bluechip Fund - Regular Plan - Growth",
+            "fund_house": "SBI Mutual Fund",
+            "category": "Large Cap",
+            "plan": "Regular",
+            "return_1yr_pct": 12.42,
+            "return_3yr_pct": 12.36,
+            "return_5yr_pct": 14.45,
+            "benchmark_3yr_pct": 11.49,
+            "alpha": 0.87,
+            "beta": 0.89,
+            "sharpe_ratio": 0.88,
+            "sortino_ratio": 1.29,
+            "std_dev_ann_pct": 14.0,
+            "max_drawdown_pct": -21.7,
+            "aum_crore": 14288,
+            "expense_ratio_pct": 1.54,
+            "morningstar_rating": 4,
+            "risk_grade": "Moderate"
+          },
+          {
+            "amfi_code": 119552,
+            "scheme_name": "SBI Bluechip Fund - Direct Plan - Growth",
+            "fund_house": "SBI Mutual Fund",
+            "category": "Large Cap",
+            "plan": "Direct",
+            "return_1yr_pct": 15.25,
+            "return_3yr_pct": 11.3,
+            "return_5yr_pct": 14.23,
+            "benchmark_3yr_pct": 9.52,
+            "alpha": 1.78,
+            "beta": 0.87,
+            "sharpe_ratio": 0.81,
+            "sortino_ratio": 1.29,
+            "std_dev_ann_pct": 14.0,
+            "max_drawdown_pct": -24.43,
+            "aum_crore": 1231,
+            "expense_ratio_pct": 0.66,
+            "morningstar_rating": 3,
+            "risk_grade": "Moderate"
+          },
+          {
+            "amfi_code": 119598,
+            "scheme_name": "SBI Small Cap Fund - Regular Plan - Growth",
+            "fund_house": "SBI Mutual Fund",
+            "category": "Small Cap",
+            "plan": "Regular",
+            "return_1yr_pct": 24.56,
+            "return_3yr_pct": 23.39,
+            "return_5yr_pct": 20.67,
+            "benchmark_3yr_pct": 22.16,
+            "alpha": 1.23,
+            "beta": 0.89,
+            "sharpe_ratio": 0.94,
+            "sortino_ratio": 1.35,
+            "std_dev_ann_pct": 25.0,
+            "max_drawdown_pct": -13.35,
+            "aum_crore": 19259,
+            "expense_ratio_pct": 1.43,
+            "morningstar_rating": 5,
+            "risk_grade": "Very High"
+          },
+          {
+            "amfi_code": 119599,
+            "scheme_name": "SBI Small Cap Fund - Direct Plan - Growth",
+            "fund_house": "SBI Mutual Fund",
+            "category": "Small Cap",
+            "plan": "Direct",
+            "return_1yr_pct": 20.59,
+            "return_3yr_pct": 23.14,
+            "return_5yr_pct": 21.82,
+            "benchmark_3yr_pct": 22.01,
+            "alpha": 1.13,
+            "beta": 1.04,
+            "sharpe_ratio": 0.93,
+            "sortino_ratio": 1.67,
+            "std_dev_ann_pct": 25.0,
+            "max_drawdown_pct": -24.78,
+            "aum_crore": 36061,
+            "expense_ratio_pct": 0.72,
+            "morningstar_rating": 4,
+            "risk_grade": "Very High"
+          },
+          {
+            "amfi_code": 119120,
+            "scheme_name": "SBI Magnum Gilt Fund - Regular Plan - Growth",
+            "fund_house": "SBI Mutual Fund",
+            "category": "Gilt",
+            "plan": "Regular",
+            "return_1yr_pct": 5.34,
+            "return_3yr_pct": 6.07,
+            "return_5yr_pct": 5.43,
+            "benchmark_3yr_pct": 4.47,
+            "alpha": 1.6,
+            "beta": 0.22,
+            "sharpe_ratio": 1.52,
+            "sortino_ratio": 2.11,
+            "std_dev_ann_pct": 4.0,
+            "max_drawdown_pct": -2.3,
+            "aum_crore": 24101,
+            "expense_ratio_pct": 0.77,
+            "morningstar_rating": 5,
+            "risk_grade": "Low"
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "investor_transactions",
+        "file": "08_investor_transactions.csv",
+        "rows": 32778,
+        "columns": 13,
+        "dtypes": {
+          "investor_id": "str",
+          "transaction_date": "str",
+          "amfi_code": "int64",
+          "transaction_type": "str",
+          "amount_inr": "int64",
+          "state": "str",
+          "city": "str",
+          "city_tier": "str",
+          "age_group": "str",
+          "gender": "str",
+          "annual_income_lakh": "float64",
+          "payment_mode": "str",
+          "kyc_status": "str"
+        },
+        "head": [
+          {
+            "investor_id": "INV003054",
+            "transaction_date": "2024-01-01",
+            "amfi_code": 119092,
+            "transaction_type": "SIP",
+            "amount_inr": 1834,
+            "state": "Telangana",
+            "city": "Hyderabad",
+            "city_tier": "T30",
+            "age_group": "56+",
+            "gender": "Female",
+            "annual_income_lakh": 77.1,
+            "payment_mode": "UPI",
+            "kyc_status": "Verified"
+          },
+          {
+            "investor_id": "INV002952",
+            "transaction_date": "2024-01-01",
+            "amfi_code": 148567,
+            "transaction_type": "Redemption",
+            "amount_inr": 392882,
+            "state": "Punjab",
+            "city": "Amritsar",
+            "city_tier": "B30",
+            "age_group": "18-25",
+            "gender": "Male",
+            "annual_income_lakh": 7.1,
+            "payment_mode": "Cheque",
+            "kyc_status": "Verified"
+          },
+          {
+            "investor_id": "INV003420",
+            "transaction_date": "2024-01-01",
+            "amfi_code": 118636,
+            "transaction_type": "SIP",
+            "amount_inr": 912,
+            "state": "Haryana",
+            "city": "Faridabad",
+            "city_tier": "B30",
+            "age_group": "36-45",
+            "gender": "Male",
+            "annual_income_lakh": 47.2,
+            "payment_mode": "Mandate",
+            "kyc_status": "Verified"
+          },
+          {
+            "investor_id": "INV003436",
+            "transaction_date": "2024-01-01",
+            "amfi_code": 118634,
+            "transaction_type": "SIP",
+            "amount_inr": 1102,
+            "state": "Maharashtra",
+            "city": "Mumbai",
+            "city_tier": "T30",
+            "age_group": "36-45",
+            "gender": "Female",
+            "annual_income_lakh": 54.4,
+            "payment_mode": "Cheque",
+            "kyc_status": "Pending"
+          },
+          {
+            "investor_id": "INV004691",
+            "transaction_date": "2024-01-01",
+            "amfi_code": 119094,
+            "transaction_type": "Lumpsum",
+            "amount_inr": 8682,
+            "state": "Delhi",
+            "city": "Noida",
+            "city_tier": "T30",
+            "age_group": "26-35",
+            "gender": "Male",
+            "annual_income_lakh": 14.5,
+            "payment_mode": "Net Banking",
+            "kyc_status": "Pending"
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "portfolio_holdings",
+        "file": "09_portfolio_holdings.csv",
+        "rows": 322,
+        "columns": 8,
+        "dtypes": {
+          "amfi_code": "int64",
+          "stock_symbol": "str",
+          "stock_name": "str",
+          "sector": "str",
+          "weight_pct": "float64",
+          "market_value_cr": "float64",
+          "current_price_inr": "float64",
+          "portfolio_date": "str"
+        },
+        "head": [
+          {
+            "amfi_code": 119551,
+            "stock_symbol": "POWERGRID",
+            "stock_name": "Power Grid Corporation",
+            "sector": "Utilities",
+            "weight_pct": 13.85,
+            "market_value_cr": 737.09,
+            "current_price_inr": 6011.08,
+            "portfolio_date": "2025-12-31"
+          },
+          {
+            "amfi_code": 119551,
+            "stock_symbol": "HDFCBANK",
+            "stock_name": "HDFC Bank Ltd",
+            "sector": "Banking",
+            "weight_pct": 11.19,
+            "market_value_cr": 88.97,
+            "current_price_inr": 1074.65,
+            "portfolio_date": "2025-12-31"
+          },
+          {
+            "amfi_code": 119551,
+            "stock_symbol": "GRASIM",
+            "stock_name": "Grasim Industries Ltd",
+            "sector": "Diversified",
+            "weight_pct": 9.9,
+            "market_value_cr": 208.45,
+            "current_price_inr": 5964.59,
+            "portfolio_date": "2025-12-31"
+          },
+          {
+            "amfi_code": 119551,
+            "stock_symbol": "DRREDDY",
+            "stock_name": "Dr. Reddy's Laboratories",
+            "sector": "Pharma",
+            "weight_pct": 4.76,
+            "market_value_cr": 161.32,
+            "current_price_inr": 3748.82,
+            "portfolio_date": "2025-12-31"
+          },
+          {
+            "amfi_code": 119551,
+            "stock_symbol": "ASIANPAINT",
+            "stock_name": "Asian Paints Ltd",
+            "sector": "Paints",
+            "weight_pct": 10.25,
+            "market_value_cr": 725.9,
+            "current_price_inr": 1321.45,
+            "portfolio_date": "2025-12-31"
+          }
+        ],
+        "nulls": {}
+      },
+      {
+        "dataset": "benchmark_indices",
+        "file": "10_benchmark_indices.csv",
+        "rows": 8050,
+        "columns": 3,
+        "dtypes": {
+          "date": "str",
+          "index_name": "str",
+          "close_value": "float64"
+        },
+        "head": [
+          {
+            "date": "2022-01-03",
+            "index_name": "NIFTY50",
+            "close_value": 17492.79
+          },
+          {
+            "date": "2022-01-04",
+            "index_name": "NIFTY50",
+            "close_value": 17689.64
+          },
+          {
+            "date": "2022-01-05",
+            "index_name": "NIFTY50",
+            "close_value": 17835.05
+          },
+          {
+            "date": "2022-01-06",
+            "index_name": "NIFTY50",
+            "close_value": 17878.51
+          },
+          {
+            "date": "2022-01-07",
+            "index_name": "NIFTY50",
+            "close_value": 17759.15
+          }
+        ],
+        "nulls": {}
+      }
+    ],
+    "fund_houses": [
+      "Aditya Birla Sun Life MF",
+      "Axis Mutual Fund",
+      "DSP Mutual Fund",
+      "HDFC Mutual Fund",
+      "ICICI Prudential MF",
+      "Kotak Mahindra MF",
+      "Mirae Asset MF",
+      "Nippon India MF",
+      "SBI Mutual Fund",
+      "UTI Mutual Fund"
+    ],
+    "categories": [
+      "Debt",
+      "Equity"
+    ],
+    "sub_categories": [
+      "ELSS",
+      "Flexi Cap",
+      "Gilt",
+      "Index",
+      "Index/ETF",
+      "Large & Mid Cap",
+      "Large Cap",
+      "Liquid",
+      "Mid Cap",
+      "Short Duration",
+      "Small Cap",
+      "Value"
+    ],
+    "risk_grades": [
+      "High",
+      "Low",
+      "Moderate",
+      "Moderately High",
+      "Very High"
+    ],
+    "amfi_code_min_digits": 6,
+    "amfi_code_max_digits": 6,
+    "amfi_codes_missing_from_nav": [],
+    "amfi_codes_orphan_in_nav": [],
+    "anomalies": [
+      "monthly_sip_inflows.yoy_growth_pct is null for the first 12 months (2022); a prior year is not in the file.",
+      "category_inflows covers Apr 2024-Mar 2025 only, so it cannot support a 2022-2025 heatmap without stating that limit.",
+      "industry_folio_count is a quarterly-style series (21 points), not a row for every month.",
+      "aum_by_fund_house is a snapshot table (9 dates), not a daily AUM series.",
+      "nav_history contains weekdays only and matches the Nifty trading calendar; weekends are absent rather than stored as nulls.",
+      "portfolio_holdings does not cover every scheme in fund_master (debt and a few other schemes have no stock rows).",
+      "Fund-house AUM is in lakh crore. Scheme AUM in scheme_performance is in crore. Those units are not interchangeable.",
+      "The ten fund houses in the Dec 2025 snapshot sum to about 62.7 lakh crore and 1,522 schemes, which is the sample total, not an all-India 81 lakh crore figure.",
+      "AMFI codes in this file are 5-6 digit integers. Direct and Regular plans are separate codes; the plan is not a reliable suffix of the code.",
+      "Risk is stored as risk_category on fund_master and risk_grade on scheme_performance. mfapi.in does not return a risk grade."
+    ]
+  },
+  "notes": {
+    "fund_master": [
+      "fund_master rows dropped as incomplete or duplicate: 0"
+    ],
+    "nav_history": [
+      "nav rows removed for nulls or NAV <= 0: 0",
+      "duplicate (amfi_code, date) NAV rows removed: 0",
+      "NAV rows created by forward-fill across weekends and gaps: 18320",
+      "trading-day NAV rows retained: 46000"
+    ],
+    "transactions": [
+      "unmapped transaction_type values: none",
+      "rows with KYC outside Verified/Pending/Rejected: 0",
+      "transaction rows removed by validation: 0"
+    ],
+    "performance": [
+      "non-numeric performance fields: none",
+      "expense ratios outside 0.1%-2.5%: 0"
+    ],
+    "aum": [
+      "aum_lakh_crore is fund-house AUM. aum_crore on this table is the same quantity expressed in crore (lakh crore x 100,000)."
+    ],
+    "sip": [
+      "SIP YoY left null for 12 months with no base year, rather than filled with zero."
+    ],
+    "category": [
+      "category inflow months span 2024-04-01 to 2025-03-01."
+    ],
+    "folios": [
+      "folio observations retained: 21"
+    ],
+    "holdings": [
+      "schemes with holdings: 34"
+    ],
+    "benchmarks": [
+      "benchmark series: ['BSE_SMALLCAP', 'CRISIL_GILT', 'CRISIL_LIQUID', 'NIFTY100', 'NIFTY50', 'NIFTY500', 'NIFTY_MIDCAP150']"
+    ]
+  },
+  "verification": {
+    "fund_master_source": 40,
+    "fund_master_loaded": 40,
+    "nav_source": 46000,
+    "nav_trading_rows": 46000,
+    "nav_calendar_rows": 64320,
+    "transactions_source": 32778,
+    "transactions_loaded": 32778,
+    "performance_source": 40,
+    "performance_loaded": 40,
+    "aum_source": 90,
+    "aum_loaded": 90,
+    "sip_source": 48,
+    "sip_loaded": 48,
+    "category_source": 144,
+    "category_loaded": 144,
+    "folios_source": 21,
+    "folios_loaded": 21,
+    "holdings_source": 322,
+    "holdings_loaded": 322,
+    "benchmark_source": 8050,
+    "benchmark_loaded": 8050,
+    "nav_trading_matches_source": true
+  },
+  "row_counts": {
+    "dim_fund": 40,
+    "dim_date": 1610,
+    "fact_nav": 64320,
+    "fact_transactions": 32778,
+    "fact_performance": 40,
+    "fact_aum": 90,
+    "fact_sip_inflows": 48,
+    "fact_category_inflows": 144,
+    "fact_folios": 21,
+    "fact_benchmark": 8050,
+    "fact_holdings": 322
+  }
+}
